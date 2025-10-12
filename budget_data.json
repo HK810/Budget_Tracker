@@ -1,0 +1,72 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "amount": 500.0,
+      "type": "expense",
+      "category_id": "food",
+      "description": "spent on egg roll",
+      "date": "2025-10-12T22:44:45.162949",
+      "created_at": "2025-10-12T22:44:45.162973"
+    }
+  ],
+  "categories": {
+    "expense": [
+      {
+        "name": "Food & Dining",
+        "id": "food"
+      },
+      {
+        "name": "Transportation",
+        "id": "transport"
+      },
+      {
+        "name": "Shopping",
+        "id": "shopping"
+      },
+      {
+        "name": "Entertainment",
+        "id": "entertainment"
+      },
+      {
+        "name": "Bills & Utilities",
+        "id": "bills"
+      },
+      {
+        "name": "Healthcare",
+        "id": "healthcare"
+      },
+      {
+        "name": "Education",
+        "id": "education"
+      },
+      {
+        "name": "Other",
+        "id": "other"
+      }
+    ],
+    "income": [
+      {
+        "name": "Salary",
+        "id": "salary"
+      },
+      {
+        "name": "Freelance",
+        "id": "freelance"
+      },
+      {
+        "name": "Investment",
+        "id": "investment"
+      },
+      {
+        "name": "Gift",
+        "id": "gift"
+      },
+      {
+        "name": "Other",
+        "id": "other"
+      }
+    ]
+  },
+  "budgets": {}
+}

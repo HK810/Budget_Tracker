@@ -1,0 +1,13 @@
+# Budget Tracker Requirements
+# No external dependencies required - uses Python standard library only
+
+# For future web UI development, you might want:
+# flask>=2.0.0
+# fastapi>=0.68.0
+# uvicorn>=0.15.0
+# sqlalchemy>=1.4.0
+# alembic>=1.6.0
+# pandas>=1.3.0  # for advanced data analysis
+# matplotlib>=3.5.0  # for charts and graphs
+# plotly>=5.0.0  # for interactive visualizations
+# openpyxl>=3.0.0  # for Excel export
