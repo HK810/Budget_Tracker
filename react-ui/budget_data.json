@@ -1,0 +1,72 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "amount": 34.0,
+      "type": "expense",
+      "category_id": "food",
+      "description": "",
+      "date": "2025-10-20T00:00:00",
+      "created_at": "2025-10-21T00:06:51.008139"
+    }
+  ],
+  "categories": {
+    "expense": [
+      {
+        "name": "Food & Dining",
+        "id": "food"
+      },
+      {
+        "name": "Transportation",
+        "id": "transport"
+      },
+      {
+        "name": "Shopping",
+        "id": "shopping"
+      },
+      {
+        "name": "Entertainment",
+        "id": "entertainment"
+      },
+      {
+        "name": "Bills & Utilities",
+        "id": "bills"
+      },
+      {
+        "name": "Healthcare",
+        "id": "healthcare"
+      },
+      {
+        "name": "Education",
+        "id": "education"
+      },
+      {
+        "name": "Other",
+        "id": "other"
+      }
+    ],
+    "income": [
+      {
+        "name": "Salary",
+        "id": "salary"
+      },
+      {
+        "name": "Freelance",
+        "id": "freelance"
+      },
+      {
+        "name": "Investment",
+        "id": "investment"
+      },
+      {
+        "name": "Gift",
+        "id": "gift"
+      },
+      {
+        "name": "Other",
+        "id": "other"
+      }
+    ]
+  },
+  "budgets": {}
+}
